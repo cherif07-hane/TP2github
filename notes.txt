@@ -3,3 +3,5 @@
 "modifier sur main" 
 "conflit ." 
 
+"sauvegarder une modification" 
+"sauvegarder une modification" 
